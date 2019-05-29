@@ -90,7 +90,7 @@ make new alloc_page_exact()
 1. Download from ftp - ftp://ftp.alsa-project.org/pub/lib/alsa-lib-1.1.4.1.tar.bz2
 2. Decompress alsa-lib-1.1.4.1.tar.bz2
 3. cd <alsa-lib-1.1.4.1 location>
-4. CC=<CROSS_COMPILE>-gcc ./configure
+4. CC=<CROSS_COMPILE>-gcc ./configure --host=<CROSS_COMPILE>
 5. make
 6. sudo make DESTDIR=<install_path> install
 
